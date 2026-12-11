@@ -126,6 +126,6 @@ When you ask a question, the app:
 - The vector database is stored in `db/chroma` and is reused across runs.
 - This project is intended for learning and experimentation, not for production deployment.
 
-## License
-
-This project is currently intended for educational use. Add a formal license if you plan to share or distribute it publicly.
+## Screenshots
+![alt text](screenshots/py2.png)
+![alt text](screenshots/py1.png)
